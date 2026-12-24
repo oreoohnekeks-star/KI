@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "mcki",
+  "version": "1.0.0",
+  "name": "Minecraft-KI",
+  "description": "Ingame-Assistent mit Rezepten aus den Spieldaten, Minecraft-Wiki und optionaler KI.",
+  "environment": "client",
+  "entrypoints": { "client": ["de.mcki.McKiMod"] },
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
